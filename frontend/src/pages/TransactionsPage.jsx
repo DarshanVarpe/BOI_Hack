@@ -25,7 +25,7 @@ export default function TransactionsPage({ onNavigate, toast }) {
 
   useEffect(() => {
     // Setup WebSocket for Real-Time Event Streaming
-    const wsUrl = `ws://localhost:5000/api/ws`
+    const wsUrl = `ws://${window.location.host}/api/ws`
     console.log("Attempting to connect WebSocket to:", wsUrl)
     const ws = new WebSocket(wsUrl)
     
